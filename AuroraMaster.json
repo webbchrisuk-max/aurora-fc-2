@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T20:14:49.279Z",
+    "generated_at": "2026-11-29T20:44:49.541Z",
     "spreadsheet_name": "AuroraData 2 ? Consolidated",
     "spreadsheet_id": "1ZDdYmyDrvNuz3utKmgsToKL7NqsibzbWyIo0vg-TjcA",
     "source": "AuroraData 2 ? Consolidated",
@@ -5299,7 +5299,7 @@
       "scout_rating": "???",
       "notes": "FTSE 250 scout pool ? not currently held.",
       "date_checked": "29/11/2026",
-      "last_updated": "29/11/2026 20:14:49",
+      "last_updated": "29/11/2026 20:44:49",
       "squad_role": "Financial Scout",
       "promotion_impact_score": "64",
       "trial_status": "Scout Candidate",
@@ -5854,7 +5854,7 @@
       "scout_rating": "???",
       "notes": "AUDITED 23/07/2026 ? Anglo American regular FY2025 dividend corrected to 23 US cents and converted to GBP through FXRates. Prospective merger-related special distributions are excluded from recurring annual income.",
       "date_checked": "29/11/2026",
-      "last_updated": "29/11/2026 20:14:49",
+      "last_updated": "29/11/2026 20:44:49",
       "squad_role": "Former Player",
       "promotion_impact_score": "23",
       "trial_status": "Former Player Review",
@@ -11116,12 +11116,12 @@
       "annual_dps_native": "4.12",
       "low_52w_native": "71.73",
       "high_52w_native": "91.15",
-      "fx_rate_to_gbp": "0.835",
-      "live_price_gbp": "81.53775",
-      "annual_dps_gbp": "3.4402",
-      "low_52w_gbp": "59.89455",
-      "high_52w_gbp": "76.11025",
-      "fair_value_gbp": "68.0024",
+      "fx_rate_to_gbp": "0.83501",
+      "live_price_gbp": "81.5387265",
+      "annual_dps_gbp": "3.4402412",
+      "low_52w_gbp": "59.8952673",
+      "high_52w_gbp": "76.1111615",
+      "fair_value_gbp": "68.0032144",
       "sector": "HEALTHCARE",
       "role": "EUROPEAN HEALTHCARE INCOME",
       "yield_pct": "0.04219150026",
@@ -11446,7 +11446,7 @@
       "annual_dps_native": "3.63",
       "low_52w_native": "70.8",
       "high_52w_native": "95.175",
-      "fx_rate_to_gbp": "0.5085066",
+      "fx_rate_to_gbp": "0.5085274",
       "live_price_gbp": "46.43836167",
       "annual_dps_gbp": "1.900465083",
       "low_52w_gbp": "37.06692228",
@@ -11578,7 +11578,7 @@
       "annual_dps_native": "2.25",
       "low_52w_native": "40.97",
       "high_52w_native": "55.05",
-      "fx_rate_to_gbp": "0.835",
+      "fx_rate_to_gbp": "0.83501",
       "live_price_gbp": "43.6959105",
       "annual_dps_gbp": "1.9221075",
       "low_52w_gbp": "34.9994419",
@@ -11611,7 +11611,7 @@
       "annual_dps_native": "1.22",
       "low_52w_native": "14.31",
       "high_52w_native": "23.38",
-      "fx_rate_to_gbp": "0.5085066",
+      "fx_rate_to_gbp": "0.5085274",
       "live_price_gbp": "9.235317924",
       "annual_dps_gbp": "0.638723802",
       "low_52w_gbp": "7.491916071",
@@ -11677,7 +11677,7 @@
       "annual_dps_native": "0.49",
       "low_52w_native": "7.575",
       "high_52w_native": "10.31",
-      "fx_rate_to_gbp": "0.835",
+      "fx_rate_to_gbp": "0.83501",
       "live_price_gbp": "8.1070223",
       "annual_dps_gbp": "0.4185923",
       "low_52w_gbp": "6.47109525",
@@ -11809,7 +11809,7 @@
       "annual_dps_native": "3.4",
       "low_52w_native": "49.24",
       "high_52w_native": "81.34",
-      "fx_rate_to_gbp": "0.835",
+      "fx_rate_to_gbp": "0.83501",
       "live_price_gbp": "64.7365806",
       "annual_dps_gbp": "2.904518",
       "low_52w_gbp": "42.0642548",
@@ -11875,7 +11875,7 @@
       "annual_dps_native": "5.89",
       "low_52w_native": "100.75",
       "high_52w_native": "195.84",
-      "fx_rate_to_gbp": "0.5085066",
+      "fx_rate_to_gbp": "0.5085274",
       "live_price_gbp": "87.74075572",
       "annual_dps_gbp": "3.083674749",
       "low_52w_gbp": "52.74706808",
@@ -11908,7 +11908,7 @@
       "annual_dps_native": "1.95",
       "low_52w_native": "35.52",
       "high_52w_native": "65.04",
-      "fx_rate_to_gbp": "0.5085066",
+      "fx_rate_to_gbp": "0.5085274",
       "live_price_gbp": "32.11943054",
       "annual_dps_gbp": "1.020910995",
       "low_52w_gbp": "18.59628643",
@@ -41297,7 +41297,7 @@
     },
     {
       "Currency": "AUD",
-      "Rate_to_GBP": "0.5085066"
+      "Rate_to_GBP": "0.5085274"
     },
     {
       "Currency": "CAD",
@@ -41305,7 +41305,7 @@
     },
     {
       "Currency": "EUR",
-      "Rate_to_GBP": "0.835"
+      "Rate_to_GBP": "0.83501"
     },
     {
       "Currency": "CHF",
@@ -41320,167 +41320,167 @@
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "Name",
       "Last updated": "Chemistry Risk",
-      "29/11/2026 20:14:49": "Balance Note"
+      "29/11/2026 20:44:49": "Balance Note"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "IMPERIAL BRANDS",
       "Last updated": "Normal",
-      "29/11/2026 20:14:49": "No major chemistry issue."
+      "29/11/2026 20:44:49": "No major chemistry issue."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "GCP INFRASTRUCTURE",
       "Last updated": "Concentration Watch",
-      "29/11/2026 20:14:49": "Good candidate, but check sector concentration before buying."
+      "29/11/2026 20:44:49": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "SEQUOIA ECONOMIC INFRASTRUCTURE",
       "Last updated": "Concentration Watch",
-      "29/11/2026 20:14:49": "Good candidate, but check sector concentration before buying."
+      "29/11/2026 20:44:49": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "LONDONMETRIC PROPERTY",
       "Last updated": "Concentration Watch",
-      "29/11/2026 20:14:49": "Good candidate, but check sector concentration before buying."
+      "29/11/2026 20:44:49": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "BT GROUP",
       "Last updated": "Balance Booster",
-      "29/11/2026 20:14:49": "Could improve balance if promoted."
+      "29/11/2026 20:44:49": "Could improve balance if promoted."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "BRITISH AMERICAN TOBACCO",
       "Last updated": "Balance Booster",
-      "29/11/2026 20:14:49": "Helps squad quality and balances the income engine."
+      "29/11/2026 20:44:49": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "RECKITT",
       "Last updated": "Balance Booster",
-      "29/11/2026 20:14:49": "Helps squad quality and balances the income engine."
+      "29/11/2026 20:44:49": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "UNILEVER",
       "Last updated": "Balance Booster",
-      "29/11/2026 20:14:49": "Helps squad quality and balances the income engine."
+      "29/11/2026 20:44:49": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "Name",
       "Last updated": "Chemistry Risk",
-      "29/11/2026 20:14:49": "Balance Note"
+      "29/11/2026 20:44:49": "Balance Note"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "REGIONAL REIT",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "ARES CAPITAL",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "FORESIGHT SOLAR FUND",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "TAYLOR WIMPEY",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "PRIMARY HEALTH PROPERTIES",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "THE RENEWABLES INFRASTRUCTURE GROUP",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "SAINSBURY'S",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "LONDONMETRIC PROPERTY",
       "Last updated": "#REF!",
-      "29/11/2026 20:14:49": "#REF!"
+      "29/11/2026 20:44:49": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "29/11/2026 20:14:49": ""
+      "29/11/2026 20:44:49": ""
     }
   ],
   "AuroraTimes": [
@@ -42046,7 +42046,7 @@
     {
       "Section": "System",
       "Field": "Last update",
-      "Value": "29/11/2026 19:37:03",
+      "Value": "29/11/2026 20:37:03",
       "Rule / Formula": "updateMarketRegime()",
       "Notes": "Preferred: captains, defensive income, existing strong holdings | Avoid: large new punts, uncovered high yield, overconcentration, overvalued low-yield positions"
     }
