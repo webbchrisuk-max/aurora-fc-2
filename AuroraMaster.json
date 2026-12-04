@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T17:14:46.007Z",
+    "generated_at": "2026-12-04T17:44:45.436Z",
     "spreadsheet_name": "AuroraData 2 ? Consolidated",
     "spreadsheet_id": "1ZDdYmyDrvNuz3utKmgsToKL7NqsibzbWyIo0vg-TjcA",
     "source": "AuroraData 2 ? Consolidated",
@@ -2463,11 +2463,11 @@
       "google_symbol": "NASDAQ:ARCC",
       "quote_unit": "MAJOR",
       "enabled": "TRUE",
-      "native_price": "19.12",
+      "native_price": "19.11",
       "quote_currency": "USD",
-      "fx_to_gbp": "0.768675",
-      "price_gbp": "14.697066",
-      "trade_time": "46360.50135",
+      "fx_to_gbp": "0.769435",
+      "price_gbp": "14.70390285",
+      "trade_time": "46360.5203",
       "data_delay_minutes": "0",
       "status": "UPDATED",
       "last_checked_at": "2026-08-16T17:32:58.382Z",
@@ -2495,10 +2495,10 @@
       "google_symbol": "LON:BATS",
       "quote_unit": "PENCE",
       "enabled": "TRUE",
-      "native_price": "4668",
+      "native_price": "4691.49",
       "quote_currency": "GBX",
       "fx_to_gbp": "0.01",
-      "price_gbp": "46.68",
+      "price_gbp": "46.9149",
       "trade_time": "46360.71642",
       "data_delay_minutes": "0",
       "status": "UPDATED",
@@ -2575,11 +2575,11 @@
       "google_symbol": "LON:IMB",
       "quote_unit": "PENCE",
       "enabled": "TRUE",
-      "native_price": "3596.65",
+      "native_price": "3596",
       "quote_currency": "GBX",
       "fx_to_gbp": "0.01",
-      "price_gbp": "35.9665",
-      "trade_time": "46360.69867",
+      "price_gbp": "35.96",
+      "trade_time": "46360.71442",
       "data_delay_minutes": "0",
       "status": "UPDATED",
       "last_checked_at": "2026-08-16T17:32:58.382Z",
@@ -2799,11 +2799,11 @@
       "google_symbol": "LON:VWRA",
       "quote_unit": "MAJOR",
       "enabled": "TRUE",
-      "native_price": "183.49",
+      "native_price": "183.04",
       "quote_currency": "USD",
-      "fx_to_gbp": "0.768675",
-      "price_gbp": "141.0441758",
-      "trade_time": "46360.70076",
+      "fx_to_gbp": "0.769435",
+      "price_gbp": "140.8373824",
+      "trade_time": "46360.72053",
       "data_delay_minutes": "0",
       "status": "",
       "last_checked_at": "",
@@ -4804,7 +4804,7 @@
       "sector": "Tobacco",
       "role": "Defensive Quality",
       "benchmark": "FTSE 100",
-      "live_price": "46.68",
+      "live_price": "46.9149",
       "dividend_yield": "0.05750762732",
       "annual_dps": "2.4504",
       "low_52w": "37.44",
@@ -4989,7 +4989,7 @@
       "sector": "Financial services",
       "role": "Financial Scout",
       "benchmark": "FTSE 250",
-      "live_price": "17.98",
+      "live_price": "17.8",
       "dividend_yield": "0.05789473684",
       "annual_dps": "0.99",
       "low_52w": "14.9",
@@ -5063,7 +5063,7 @@
       "sector": "Retailers",
       "role": "Cyclical Scout",
       "benchmark": "FTSE 250",
-      "live_price": "2.2607",
+      "live_price": "2.225",
       "dividend_yield": "0.05477386935",
       "annual_dps": "0.109",
       "low_52w": "1.692",
@@ -5299,7 +5299,7 @@
       "scout_rating": "???",
       "notes": "FTSE 250 scout pool ? not currently held.",
       "date_checked": "04/12/2026",
-      "last_updated": "04/12/2026 17:14:46",
+      "last_updated": "04/12/2026 17:44:45",
       "squad_role": "Financial Scout",
       "promotion_impact_score": "64",
       "trial_status": "Scout Candidate",
@@ -5396,7 +5396,7 @@
       "sector": "Mining",
       "role": "Commodity Scout",
       "benchmark": "FTSE 250",
-      "live_price": "1.005",
+      "live_price": "1.004",
       "dividend_yield": "0.02007366483",
       "annual_dps": "0.0218",
       "low_52w": "0.8765",
@@ -5581,7 +5581,7 @@
       "sector": "Industrial goods and services",
       "role": "Industrial Quality",
       "benchmark": "FTSE 100",
-      "live_price": "22.7",
+      "live_price": "23.25",
       "dividend_yield": "0.0156649136",
       "annual_dps": "0.417",
       "low_52w": "20.48",
@@ -5729,7 +5729,7 @@
       "sector": "Mining",
       "role": "Commodity / Utility Scout",
       "benchmark": "FTSE 100",
-      "live_price": "61.71",
+      "live_price": "61.3038",
       "dividend_yield": "0.04239836251",
       "annual_dps": "3.0035",
       "low_52w": "54.42",
@@ -5827,6 +5827,43 @@
       "chemistry_role": "General Scout",
       "chemistry_risk": "Normal",
       "squad_balance_note": "No major chemistry issue."
+    },
+    {
+      "buy_strength": "62",
+      "ticker": "AAL",
+      "company_name": "Anglo American plc",
+      "scout_status": "SCOUT",
+      "league": "FTSE 100",
+      "exchange": "LSE",
+      "country": "UK",
+      "currency": "GBP",
+      "sector": "Mining",
+      "role": "Commodity / Utility Scout",
+      "benchmark": "FTSE 100",
+      "live_price": "34.208",
+      "dividend_yield": "0.005173352725",
+      "annual_dps": "0.17697005",
+      "low_52w": "27.57",
+      "high_52w": "46.438",
+      "fair_value": "37.004",
+      "valuation_status": "Undervalued",
+      "payout_risk": "LOW",
+      "income_from_500": "2.586676362",
+      "income_from_2000": "10.34670545",
+      "watchlist_status": "SCOUT",
+      "scout_rating": "???",
+      "notes": "AUDITED 23/07/2026 ? Anglo American regular FY2025 dividend corrected to 23 US cents and converted to GBP through FXRates. Prospective merger-related special distributions are excluded from recurring annual income.",
+      "date_checked": "04/12/2026",
+      "last_updated": "04/12/2026 17:44:45",
+      "squad_role": "Former Player",
+      "promotion_impact_score": "23",
+      "trial_status": "Former Player Review",
+      "trial_rank": "101",
+      "trial_verdict": "Re-scout before re-signing",
+      "manager_note": "#REF!",
+      "chemistry_role": "#REF!",
+      "chemistry_risk": "#REF!",
+      "squad_balance_note": "#REF!"
     },
     {
       "buy_strength": "61",
@@ -6210,11 +6247,11 @@
       "sector": "Support services",
       "role": "Industrial Quality",
       "benchmark": "FTSE 100",
-      "live_price": "28.38716775",
+      "live_price": "28.41523455",
       "dividend_yield": "0.02055520898",
-      "annual_dps": "0.506556825",
-      "low_52w": "20.6278287",
-      "high_52w": "27.01383916",
+      "annual_dps": "0.507057665",
+      "low_52w": "20.64822373",
+      "high_52w": "27.04054813",
       "fair_value": "22.91019584",
       "valuation_status": "Neutral",
       "payout_risk": "LOW",
@@ -6249,7 +6286,7 @@
       "benchmark": "FTSE 100",
       "live_price": "9.6642",
       "dividend_yield": "0.01916676741",
-      "annual_dps": "0.20446755",
+      "annual_dps": "0.20466971",
       "low_52w": "8.674",
       "high_52w": "12.38",
       "fair_value": "10.741",
@@ -6284,7 +6321,7 @@
       "sector": "Pharmaceuticals & biotechnology",
       "role": "Healthcare Quality",
       "benchmark": "FTSE 100",
-      "live_price": "3.686",
+      "live_price": "3.685",
       "dividend_yield": "0.01996625422",
       "annual_dps": "0.071",
       "low_52w": "3.105",
@@ -6397,7 +6434,7 @@
       "benchmark": "FTSE 100",
       "live_price": "2.8308",
       "dividend_yield": "0.01607594303",
-      "annual_dps": "0.054575925",
+      "annual_dps": "0.054629885",
       "low_52w": "2.224",
       "high_52w": "4.362",
       "fair_value": "3.239",
@@ -6569,43 +6606,6 @@
       "squad_balance_note": "No major chemistry issue."
     },
     {
-      "buy_strength": "62",
-      "ticker": "AAL",
-      "company_name": "Anglo American plc",
-      "scout_status": "SCOUT",
-      "league": "FTSE 100",
-      "exchange": "LSE",
-      "country": "UK",
-      "currency": "GBP",
-      "sector": "Mining",
-      "role": "Commodity / Utility Scout",
-      "benchmark": "FTSE 100",
-      "live_price": "34.8923",
-      "dividend_yield": "0.005066884384",
-      "annual_dps": "0.17679525",
-      "low_52w": "27.57",
-      "high_52w": "46.438",
-      "fair_value": "37.004",
-      "valuation_status": "Undervalued",
-      "payout_risk": "LOW",
-      "income_from_500": "2.533442192",
-      "income_from_2000": "10.13376877",
-      "watchlist_status": "SCOUT",
-      "scout_rating": "???",
-      "notes": "AUDITED 23/07/2026 ? Anglo American regular FY2025 dividend corrected to 23 US cents and converted to GBP through FXRates. Prospective merger-related special distributions are excluded from recurring annual income.",
-      "date_checked": "04/12/2026",
-      "last_updated": "04/12/2026 17:14:46",
-      "squad_role": "Former Player",
-      "promotion_impact_score": "23",
-      "trial_status": "Former Player Review",
-      "trial_rank": "101",
-      "trial_verdict": "Re-scout before re-signing",
-      "manager_note": "#REF!",
-      "chemistry_role": "#REF!",
-      "chemistry_risk": "#REF!",
-      "squad_balance_note": "#REF!"
-    },
-    {
       "buy_strength": "48",
       "ticker": "ICG",
       "company_name": "ICG",
@@ -6691,7 +6691,7 @@
       "sector": "Retailers",
       "role": "Value Retail Scout",
       "benchmark": "FTSE 250",
-      "live_price": "3.592",
+      "live_price": "3.5653",
       "dividend_yield": "0.0411311054",
       "annual_dps": "0.096",
       "low_52w": "1.4",
@@ -8504,11 +8504,11 @@
       "sector": "Travel & leisure",
       "role": "Cyclical Scout",
       "benchmark": "FTSE 100",
-      "live_price": "138.1693313",
+      "live_price": "138.3059413",
       "dividend_yield": "0.01161473088",
-      "annual_dps": "1.418205375",
-      "low_52w": "87.505962",
-      "high_52w": "135.0561975",
+      "annual_dps": "1.419607575",
+      "low_52w": "87.5924804",
+      "high_52w": "135.1897295",
       "fair_value": "107.0269554",
       "valuation_status": "Overvalued",
       "payout_risk": "LOW",
@@ -10724,7 +10724,7 @@
       "buy_strength": "77",
       "ticker": "LON:IMB",
       "name": "IMPERIAL BRANDS",
-      "live_price": "35.9665",
+      "live_price": "35.96",
       "annual_dps": "1.64",
       "low_52w": "26.26",
       "high_52w": "36.32",
@@ -10844,7 +10844,7 @@
       "buy_strength": "65",
       "ticker": "LON:BATS",
       "name": "BRITISH AMERICAN TOBACCO",
-      "live_price": "46.68",
+      "live_price": "46.9149",
       "annual_dps": "2.4504",
       "low_52w": "33.948",
       "high_52w": "50.037",
@@ -11116,12 +11116,12 @@
       "annual_dps_native": "4.12",
       "low_52w_native": "71.73",
       "high_52w_native": "91.15",
-      "fx_rate_to_gbp": "0.833265",
-      "live_price_gbp": "83.01819195",
-      "annual_dps_gbp": "3.4330518",
-      "low_52w_gbp": "59.77009845",
-      "high_52w_gbp": "75.95210475",
-      "fair_value_gbp": "67.8611016",
+      "fx_rate_to_gbp": "0.833375",
+      "live_price_gbp": "83.02915125",
+      "annual_dps_gbp": "3.433505",
+      "low_52w_gbp": "59.77798875",
+      "high_52w_gbp": "75.96213125",
+      "fair_value_gbp": "67.87006",
       "sector": "HEALTHCARE",
       "role": "EUROPEAN HEALTHCARE INCOME",
       "yield_pct": "0.04135300612",
@@ -11145,7 +11145,7 @@
       "name": "BCE Inc",
       "market": "CANADA",
       "currency": "CAD",
-      "live_price_native": "21.36",
+      "live_price_native": "21.35",
       "annual_dps_native": "1.75",
       "low_52w_native": "29.68",
       "high_52w_native": "36.25",
@@ -11182,7 +11182,7 @@
       "annual_dps_native": "30",
       "low_52w_native": "521",
       "high_52w_native": "606.8",
-      "fx_rate_to_gbp": "0.90333",
+      "fx_rate_to_gbp": "0.90358",
       "live_price_gbp": "538.54398",
       "annual_dps_gbp": "27.25425",
       "low_52w_gbp": "473.315475",
@@ -11211,11 +11211,11 @@
       "name": "VICI Properties",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "24.66",
+      "live_price_native": "24.68",
       "annual_dps_native": "1.8",
       "low_52w_native": "26.55",
       "high_52w_native": "34.01",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "19.48767386",
       "annual_dps_gbp": "1.33072128",
       "low_52w_gbp": "19.62813888",
@@ -11244,11 +11244,11 @@
       "name": "Amcor",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "45.69",
+      "live_price_native": "45.47",
       "annual_dps_native": "2.6",
       "low_52w_native": "36.25",
       "high_52w_native": "50.94",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "34.02950029",
       "annual_dps_gbp": "1.92215296",
       "low_52w_gbp": "26.799248",
@@ -11277,11 +11277,11 @@
       "name": "Pfizer",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "28.89",
+      "live_price_native": "28.91",
       "annual_dps_native": "1.72",
       "low_52w_native": "23.11",
       "high_52w_native": "28.75",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "19.80556838",
       "annual_dps_gbp": "1.271578112",
       "low_52w_gbp": "17.08498266",
@@ -11310,11 +11310,11 @@
       "name": "REALTY INCOME",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "60.25",
+      "live_price_native": "60.21",
       "annual_dps_native": "3.24",
       "low_52w_native": "55.86",
       "high_52w_native": "67.94",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "46.3830295",
       "annual_dps_gbp": "2.395298304",
       "low_52w_gbp": "41.29671706",
@@ -11343,11 +11343,11 @@
       "name": "United Parcel Service",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "120.14",
+      "live_price_native": "119.57",
       "annual_dps_native": "6.56",
       "low_52w_native": "82",
       "high_52w_native": "122.41",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "77.2557632",
       "annual_dps_gbp": "4.849739776",
       "low_52w_gbp": "60.6217472",
@@ -11380,7 +11380,7 @@
       "annual_dps_native": "4.53",
       "low_52w_native": "65.35",
       "high_52w_native": "84.04",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "64.84309082",
       "annual_dps_gbp": "3.348981888",
       "low_52w_gbp": "48.31257536",
@@ -11409,7 +11409,7 @@
       "name": "Bank of Nova Scotia",
       "market": "CANADA",
       "currency": "CAD",
-      "live_price_native": "83.99",
+      "live_price_native": "84.01",
       "annual_dps_native": "4.56",
       "low_52w_native": "73.4",
       "high_52w_native": "117.63",
@@ -11446,7 +11446,7 @@
       "annual_dps_native": "3.63",
       "low_52w_native": "70.8",
       "high_52w_native": "95.175",
-      "fx_rate_to_gbp": "0.50709",
+      "fx_rate_to_gbp": "0.506895",
       "live_price_gbp": "46.43836167",
       "annual_dps_gbp": "1.900465083",
       "low_52w_gbp": "37.06692228",
@@ -11475,11 +11475,11 @@
       "name": "VERIZON",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "48.45",
+      "live_price_native": "48.46",
       "annual_dps_native": "2.83",
       "low_52w_native": "38.39",
       "high_52w_native": "51.68",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "35.84075981",
       "annual_dps_gbp": "2.092189568",
       "low_52w_gbp": "28.38132774",
@@ -11508,11 +11508,11 @@
       "name": "Procter & Gamble",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "176.25",
+      "live_price_native": "176.12",
       "annual_dps_native": "4.35",
       "low_52w_native": "137.62",
       "high_52w_native": "167.25",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "106.8643117",
       "annual_dps_gbp": "3.21590976",
       "low_52w_gbp": "101.7410348",
@@ -11545,7 +11545,7 @@
       "annual_dps_native": "3.1",
       "low_52w_native": "69.9",
       "high_52w_native": "85.075",
-      "fx_rate_to_gbp": "0.90333",
+      "fx_rate_to_gbp": "0.90358",
       "live_price_gbp": "73.59555975",
       "annual_dps_gbp": "2.8162725",
       "low_52w_gbp": "63.5024025",
@@ -11578,7 +11578,7 @@
       "annual_dps_native": "2.25",
       "low_52w_native": "40.97",
       "high_52w_native": "55.05",
-      "fx_rate_to_gbp": "0.833265",
+      "fx_rate_to_gbp": "0.833375",
       "live_price_gbp": "43.6959105",
       "annual_dps_gbp": "1.9221075",
       "low_52w_gbp": "34.9994419",
@@ -11611,7 +11611,7 @@
       "annual_dps_native": "1.22",
       "low_52w_native": "14.31",
       "high_52w_native": "23.38",
-      "fx_rate_to_gbp": "0.50709",
+      "fx_rate_to_gbp": "0.506895",
       "live_price_gbp": "9.235317924",
       "annual_dps_gbp": "0.638723802",
       "low_52w_gbp": "7.491916071",
@@ -11644,7 +11644,7 @@
       "annual_dps_native": "4.24",
       "low_52w_native": "54.7",
       "high_52w_native": "74.56",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "48.57132672",
       "annual_dps_gbp": "3.134587904",
       "low_52w_gbp": "40.43914112",
@@ -11677,7 +11677,7 @@
       "annual_dps_native": "0.49",
       "low_52w_native": "7.575",
       "high_52w_native": "10.31",
-      "fx_rate_to_gbp": "0.833265",
+      "fx_rate_to_gbp": "0.833375",
       "live_price_gbp": "8.1070223",
       "annual_dps_gbp": "0.4185923",
       "low_52w_gbp": "6.47109525",
@@ -11706,7 +11706,7 @@
       "name": "Toronto-Dominion Bank",
       "market": "CANADA",
       "currency": "CAD",
-      "live_price_native": "113.11",
+      "live_price_native": "113.1",
       "annual_dps_native": "4.48",
       "low_52w_native": "95.52",
       "high_52w_native": "164.74",
@@ -11743,7 +11743,7 @@
       "annual_dps_native": "3.7",
       "low_52w_native": "91.2",
       "high_52w_native": "131",
-      "fx_rate_to_gbp": "0.90333",
+      "fx_rate_to_gbp": "0.90358",
       "live_price_gbp": "111.233679",
       "annual_dps_gbp": "3.3613575",
       "low_52w_gbp": "82.85292",
@@ -11772,11 +11772,11 @@
       "name": "ENBRIDGE",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "48.56",
+      "live_price_native": "48.53",
       "annual_dps_native": "2.82",
       "low_52w_native": "43.59",
       "high_52w_native": "58.45",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "37.63723354",
       "annual_dps_gbp": "2.084796672",
       "low_52w_gbp": "32.22563366",
@@ -11809,7 +11809,7 @@
       "annual_dps_native": "3.4",
       "low_52w_native": "49.24",
       "high_52w_native": "81.34",
-      "fx_rate_to_gbp": "0.833265",
+      "fx_rate_to_gbp": "0.833375",
       "live_price_gbp": "64.7365806",
       "annual_dps_gbp": "2.904518",
       "low_52w_gbp": "42.0642548",
@@ -11838,11 +11838,11 @@
       "name": "Johnson & Johnson",
       "market": "USA",
       "currency": "USD",
-      "live_price_native": "267.7",
+      "live_price_native": "267.13",
       "annual_dps_native": "5.36",
       "low_52w_native": "149.04",
       "high_52w_native": "251.71",
-      "fx_rate_to_gbp": "0.768675",
+      "fx_rate_to_gbp": "0.769435",
       "live_price_gbp": "192.4740474",
       "annual_dps_gbp": "3.962592256",
       "low_52w_gbp": "110.183722",
@@ -11875,7 +11875,7 @@
       "annual_dps_native": "5.89",
       "low_52w_native": "100.75",
       "high_52w_native": "195.84",
-      "fx_rate_to_gbp": "0.50709",
+      "fx_rate_to_gbp": "0.506895",
       "live_price_gbp": "87.74075572",
       "annual_dps_gbp": "3.083674749",
       "low_52w_gbp": "52.74706808",
@@ -11908,7 +11908,7 @@
       "annual_dps_native": "1.95",
       "low_52w_native": "35.52",
       "high_52w_native": "65.04",
-      "fx_rate_to_gbp": "0.50709",
+      "fx_rate_to_gbp": "0.506895",
       "live_price_gbp": "32.11943054",
       "annual_dps_gbp": "1.020910995",
       "low_52w_gbp": "18.59628643",
@@ -20713,9 +20713,9 @@
     {
       "Name": "Ares Capital",
       "Symbol": "ARCC",
-      "Price": "14.6971",
-      "Day Change %": "-0.05",
-      "Trade Time": "46360.50135"
+      "Price": "14.7039",
+      "Day Change %": "-0.1",
+      "Trade Time": "46360.5203"
     },
     {
       "Name": "Foresight Solar Fund",
@@ -20769,9 +20769,9 @@
     {
       "Name": "Vanguard FTSE All-World",
       "Symbol": "LON:VWRA",
-      "Price": "141.0442",
-      "Day Change %": "-0.62",
-      "Trade Time": "46360.70076"
+      "Price": "140.8374",
+      "Day Change %": "-0.87",
+      "Trade Time": "46360.72053"
     },
     {
       "Name": "iShares S&P 500 Information Technology",
@@ -20818,8 +20818,8 @@
     {
       "Name": "British American Tobacco",
       "Symbol": "LON:BATS",
-      "Price": "46.6800",
-      "Day Change %": "1.74",
+      "Price": "46.9149",
+      "Day Change %": "2.26",
       "Trade Time": "46360.71642"
     },
     {
@@ -20839,9 +20839,9 @@
     {
       "Name": "IMPERIAL BRANDS",
       "Symbol": "LON:IMB",
-      "Price": "35.9665",
-      "Day Change %": "0.75",
-      "Trade Time": "46360.69867"
+      "Price": "35.9600",
+      "Day Change %": "0.73",
+      "Trade Time": "46360.71442"
     },
     {
       "Name": "OSB GROUP",
@@ -20853,9 +20853,9 @@
     {
       "Name": "RATHBONES GROUP",
       "Symbol": "LON:RAT",
-      "Price": "17.9800",
-      "Day Change %": "0.9",
-      "Trade Time": "46360.69131"
+      "Price": "17.8000",
+      "Day Change %": "-0.11",
+      "Trade Time": "46360.71875"
     },
     {
       "Name": "CENTRICA",
@@ -20867,7 +20867,7 @@
     {
       "Name": "FORTESCUE",
       "Symbol": "FVJ",
-      "Price": "7.4827",
+      "Price": "7.4837",
       "Day Change %": "-0.8",
       "Trade Time": "46360.73773"
     }
@@ -41973,11 +41973,11 @@
     },
     {
       "Currency": "USD",
-      "Rate_to_GBP": "0.768675"
+      "Rate_to_GBP": "0.769435"
     },
     {
       "Currency": "AUD",
-      "Rate_to_GBP": "0.50709"
+      "Rate_to_GBP": "0.506895"
     },
     {
       "Currency": "CAD",
@@ -41985,182 +41985,182 @@
     },
     {
       "Currency": "EUR",
-      "Rate_to_GBP": "0.833265"
+      "Rate_to_GBP": "0.833375"
     },
     {
       "Currency": "CHF",
-      "Rate_to_GBP": "0.90333"
+      "Rate_to_GBP": "0.90358"
     },
     {
       "Currency": "JPY",
-      "Rate_to_GBP": "0.004787"
+      "Rate_to_GBP": "0.004789"
     }
   ],
   "PreSeasonReport": [
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "Name",
       "Last updated": "Chemistry Risk",
-      "04/12/2026 17:14:46": "Balance Note"
+      "04/12/2026 17:44:45": "Balance Note"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "IMPERIAL BRANDS",
       "Last updated": "Normal",
-      "04/12/2026 17:14:46": "No major chemistry issue."
+      "04/12/2026 17:44:45": "No major chemistry issue."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "GCP INFRASTRUCTURE",
       "Last updated": "Concentration Watch",
-      "04/12/2026 17:14:46": "Good candidate, but check sector concentration before buying."
+      "04/12/2026 17:44:45": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "SEQUOIA ECONOMIC INFRASTRUCTURE",
       "Last updated": "Concentration Watch",
-      "04/12/2026 17:14:46": "Good candidate, but check sector concentration before buying."
+      "04/12/2026 17:44:45": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "LONDONMETRIC PROPERTY",
       "Last updated": "Concentration Watch",
-      "04/12/2026 17:14:46": "Good candidate, but check sector concentration before buying."
+      "04/12/2026 17:44:45": "Good candidate, but check sector concentration before buying."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "BT GROUP",
       "Last updated": "Balance Booster",
-      "04/12/2026 17:14:46": "Could improve balance if promoted."
+      "04/12/2026 17:44:45": "Could improve balance if promoted."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "BRITISH AMERICAN TOBACCO",
       "Last updated": "Balance Booster",
-      "04/12/2026 17:14:46": "Helps squad quality and balances the income engine."
+      "04/12/2026 17:44:45": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "RECKITT",
       "Last updated": "Balance Booster",
-      "04/12/2026 17:14:46": "Helps squad quality and balances the income engine."
+      "04/12/2026 17:44:45": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "UNILEVER",
       "Last updated": "Balance Booster",
-      "04/12/2026 17:14:46": "Helps squad quality and balances the income engine."
+      "04/12/2026 17:44:45": "Helps squad quality and balances the income engine."
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "Name",
       "Last updated": "Chemistry Risk",
-      "04/12/2026 17:14:46": "Balance Note"
+      "04/12/2026 17:44:45": "Balance Note"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "REGIONAL REIT",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "ARES CAPITAL",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "FORESIGHT SOLAR FUND",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "TAYLOR WIMPEY",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "PRIMARY HEALTH PROPERTIES",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "THE RENEWABLES INFRASTRUCTURE GROUP",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "SAINSBURY'S",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "LONDONMETRIC PROPERTY",
       "Last updated": "#REF!",
-      "04/12/2026 17:14:46": "#REF!"
+      "04/12/2026 17:44:45": "#REF!"
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     },
     {
       "Aurora City FC ? Weekly Pre-Season Report": "",
       "Last updated": "",
-      "04/12/2026 17:14:46": ""
+      "04/12/2026 17:44:45": ""
     }
   ],
   "AuroraTimes": [
@@ -42726,7 +42726,7 @@
     {
       "Section": "System",
       "Field": "Last update",
-      "Value": "04/12/2026 16:37:08",
+      "Value": "04/12/2026 17:37:01",
       "Rule / Formula": "updateMarketRegime()",
       "Notes": "Preferred: captains, defensive income, existing strong holdings | Avoid: large new punts, uncovered high yield, overconcentration, overvalued low-yield positions"
     }
@@ -121267,13 +121267,13 @@
       "sector": "BUSINESS DEVELOPMENT COMPANY",
       "role": "HIGH-YIELD CREDIT INCOME",
       "shares": "615",
-      "live_price": "14.697066",
-      "current_value": "9038.69559",
-      "book_cost": "8885.206566",
-      "average_price": "14.44749035",
-      "profit_loss": "153.489024",
-      "annual_dps": "1.475856",
-      "annual_dps_total": "907.65144",
+      "live_price": "14.70390285",
+      "current_value": "9042.900253",
+      "book_cost": "8893.991497",
+      "average_price": "14.46177479",
+      "profit_loss": "148.9087555",
+      "annual_dps": "1.4773152",
+      "annual_dps_total": "908.548848",
       "yield_pct": "0.09662808254",
       "annual_target": "1500",
       "low_52w": "13.151355",
@@ -121759,7 +121759,7 @@
       "sector": "GLOBAL EQUINITY ETF",
       "role": "GLOBAL GROWTH ENGINE",
       "shares": "0",
-      "live_price": "141.0441758",
+      "live_price": "140.8373824",
       "current_value": "0",
       "book_cost": "0",
       "average_price": "",
@@ -122046,7 +122046,7 @@
       "sector": "CONSUMER DEFENCE",
       "role": "INCOME ANCHOR",
       "shares": "39",
-      "live_price": "46.68",
+      "live_price": "46.9149",
       "current_value": "1661.79",
       "book_cost": "1733.933",
       "average_price": "44.45982051",
@@ -122169,7 +122169,7 @@
       "sector": "OTHER",
       "role": "Scout Monitor",
       "shares": "26",
-      "live_price": "35.9665",
+      "live_price": "35.96",
       "current_value": "677.7992",
       "book_cost": "714.137788",
       "average_price": "27.466838",
